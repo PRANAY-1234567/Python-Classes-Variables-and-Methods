@@ -131,7 +131,6 @@ class School:
 School.sub=("Python")
 School.display()'''
 
-'''
 class School:
     sub = "SQL"
     @classmethod
@@ -144,4 +143,4 @@ class School:
         print(f'Modificaation name is {cls.sub}')
 
 School.display()
-School.show("Python")'''
+School.show("Python")
