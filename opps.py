@@ -1,4 +1,4 @@
-'''#way --2
+#way --2
 
 class Bank:
     Holder ="ABC"
@@ -14,7 +14,7 @@ b.bal=9000
 #Modification through ClassName
 Bank.Holder='Joy'
 Bank.bal=5000
-b.Data()'''
+b.Data()
 
 '''
 class Flipkart:
